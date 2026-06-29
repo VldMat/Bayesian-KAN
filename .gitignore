@@ -1,0 +1,49 @@
+# ───────────────────────── Virtual environments ─────────────────────────
+.venv/
+**/.venv/
+env/
+venv/
+
+# ──────────────── Large data & exploration (not redistributed) ───────────
+# 4.9 GB: pykan venv + Forest Cover Type data + exploratory KAN work
+KAN architecture/
+forrest data set/
+# Forest Cover Type dataset — download from Kaggle (see data note in README)
+**/forest-cover-type-*/
+**/train.csv/
+*.zip
+# Medical datasets — shared by Hassan (2025) on request; not redistributed
+Hassan_Datasets/Datasets/
+
+# ───────────────────── Papers (copyright — not redistributed) ────────────
+*.pdf
+
+# ────────────── Old exploration notebooks (not part of the thesis) ───────
+BKAN_capstone.ipynb
+Bayesian_approach.ipynb
+
+# ───────────────────────── Caches / checkpoints ──────────────────────────
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ──────────── Thesis write-up & deliverables (kept local, not published) ──
+Thesis*.docx
+Thesis*.md
+Annex_Figures.docx
+Bibliography.*
+thesis_poster.*
+thesis_figures/
+~$*
+
+# ───────────────────────────── Tooling / OS ──────────────────────────────
+.claude/
+.plans/
+*_state
+*_cache_data
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

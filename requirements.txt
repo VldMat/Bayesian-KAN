@@ -1,0 +1,16 @@
+# Pinned to the versions already proven working in "KAN architecture/.venv".
+# Covers all third-party imports across the project's notebooks and scripts.
+# (bkan / mbkan are local modules in "Discrete Bkan" — no install needed.)
+
+torch==2.11.0
+pykan==0.2.8          # provides the `kan` package imported by bkan.py / mbkan.py
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+scipy==1.17.1
+sympy==1.14.0
+matplotlib==3.10.8
+seaborn==0.13.2
+tqdm==4.67.3
+PyYAML==6.0.3
+ipykernel==7.2.0      # lets Jupyter / VS Code use this venv as a kernel
