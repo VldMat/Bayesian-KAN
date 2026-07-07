@@ -55,6 +55,9 @@ All of it lives in [`Discrete Bkan/bkan.py`](Discrete%20Bkan/bkan.py).
 │   ├── BKAN_ALLSnS_Results_Summary*.ipynb  # all-features spike-and-slab variant
 │   ├── Sensitivity_analysis.ipynb          # prior (σ, π) robustness sweeps
 │   └── BKAN_{BreastCancer,Heart,Hepatitis,Pima}.ipynb  # per-dataset notebooks
+├── slideset/
+|   ├── .gitignore
+|   └── slideset
 ├── requirements.txt
 └── README.md
 ```
